@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=EB+Garamond:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --paper: #eeeae4; --muted: #aaa9b9; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #03030a; }
+body { color: var(--paper); font-family: 'DM Mono', monospace; overflow: hidden; }
+.universe { position: relative; height: 100svh; width: 100vw; overflow: hidden; background: #03030a; }
+.hud { pointer-events: none; position: absolute; inset: 0; z-index: 10; padding: 24px 28px 26px; display: flex; flex-direction: column; justify-content: space-between; }
+.hud a, .hud button { pointer-events: auto; color: inherit; text-decoration: none; }
+.brand { display: flex; flex-direction: column; gap: 4px; }
+.brand-name { font-family: 'EB Garamond', serif; font-size: 17px; letter-spacing: .01em; }
+.brand-sub { color: #898795; font-size: 8px; letter-spacing: .2em; text-transform: uppercase; }
+.hud-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.hud-link { color: #b7b5c3; font-size: 9px; letter-spacing: .15em; text-transform: uppercase; }
+.menu-mark { width: 16px; height: 11px; margin-left: 28px; border-top: 1px solid #898795; border-bottom: 1px solid #898795; }
+.explore { align-self: center; display: flex; flex-direction: column; align-items: center; gap: 11px; color: #898795; font-size: 9px; letter-spacing: .18em; text-transform: uppercase; }
+.scroll-line { height: 27px; width: 1px; background: linear-gradient(#d4bfd7, transparent); opacity: .65; }
+.scene-label { position: absolute; pointer-events: none; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; }
+.scene-label-name { font-family: 'EB Garamond', serif; font-size: 18px; color: #eeeae4; }
+.scene-label-meta { margin-top: 5px; font-size: 8px; letter-spacing: .17em; text-transform: uppercase; color: #aaa9b9; }
+@media (max-width: 700px) { .hud { padding: 18px; } .scene-label-name { font-size: 14px; } }
